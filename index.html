@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Flight Tracker (India)</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f6ff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 420px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: #003c8f;
+      margin-bottom: 15px;
+    }
+
+    p.small-text {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 8px;
+      border: 1px solid #b5c6e0;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #0066d1;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    button:hover {
+      background: #004a9f;
+    }
+
+    #flightResult {
+      text-align: left;
+      margin-top: 25px;
+      background: #f7faff;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #d9e6f7;
+      display: none;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #003c8f;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Live Flight Tracker ✈️</h2>
+
+    <p class="small-text">
+      Track any airplane flying within India.  
+      Just enter the **flight number** and get live details.
+    </p>
+
+    <input type="text" id="flightNumber" placeholder="Example: AI101 or 6E205">
+    <button onclick="getFlightDetails()">Track Flight</button>
+
+    <div id="flightResult"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
